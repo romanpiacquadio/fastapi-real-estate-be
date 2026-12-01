@@ -17,7 +17,7 @@ black==26.10.1
     # via fastapi-nano (pyproject.toml)
 build==1.6.1
     # via pip-tools
-certifi==2026.7.22
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
