@@ -40,7 +40,7 @@ pycparser==3.11
     # via cffi
 pydantic==2.13.5
     # via fastapi
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via pydantic
 python-jose[cryptography]==3.5.0
     # via fastapi-nano (pyproject.toml)
