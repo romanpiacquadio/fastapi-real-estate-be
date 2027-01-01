@@ -78,7 +78,7 @@ platformdirs==4.12.4
     # via black
 pluggy==1.7.0
     # via pytest
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via
     #   python-jose
     #   rsa
